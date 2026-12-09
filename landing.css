@@ -6,5 +6,6 @@ body {
 }
 
 .popup {
+  grid-area: 2 / 1 / span 2 / span 2;
 
 }
