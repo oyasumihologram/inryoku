@@ -1,0 +1,9 @@
+html {
+  --webkit-font-smoothing: none;
+}
+
+body {
+  background-color: aliceblue;
+
+  font-family: helvetica;
+}
